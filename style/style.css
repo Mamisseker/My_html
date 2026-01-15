@@ -1,0 +1,22 @@
+@font-face {
+    font-family: 'Raleway';
+    src: url('../fonts/Raleway-Thin.eot');
+    src: url('../fonts/Raleway-Thin.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Raleway-Thin.woff2') format('woff2'),
+        url('../fonts/Raleway-Thin.woff') format('woff'),
+        url('../fonts/Raleway-Thin.ttf') format('truetype');
+    font-weight: 206;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Raleway-medium';
+    src: url('../fonts/raleway-medium/Raleway-Medium.eot');
+    src: url('../fonts/raleway-medium/Raleway-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/raleway-medium/Raleway-Medium.woff2') format('woff2'),
+        url('../fonts/raleway-medium/Raleway-Medium.woff') format('woff'),
+        url('../fonts/raleway-medium/Raleway-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}

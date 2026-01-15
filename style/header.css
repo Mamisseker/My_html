@@ -1,0 +1,89 @@
+.header__main-top {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 16px 15px;
+}
+
+.header__main-botom {
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #E1EDE6;
+    padding: 16px 15px;
+}
+
+.header__main-botom-menu-botom-navigation-block-link{
+    display: none;
+    
+    
+    
+}
+.header__main-botom-menu-botom-navigation-block-link a{
+    font-family: 'Raleway-medium';
+    color: #000000;
+    text-decoration: none;
+    font-weight:900 ;
+}
+
+.header__main-botom-menu-botom-img {
+    display: none;
+}
+
+
+.header__main-botom-menu-botom-navigation-block-img {
+    display: block; 
+}
+
+@media (min-width: 321px) {
+    
+    .header__main-botom {
+        justify-content: normal;
+        background-color: #E1EDE6;
+        padding: 38px 33px;
+    }
+    
+    .header__main-botom-menu-botom-img {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start; 
+    }
+    
+    .header__main-botom-Menu-top {
+        display: none;
+    }
+    
+    .header__main-top {
+        display: none;
+    }
+
+    .header__main-botom-menu-botom {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .header__main-botom-menu-botom-navigation-block-link {
+        display: flex;
+        gap: 60px;
+        
+
+    }
+    .header__main-botom-menu-botom-navigation-block{
+        display: flex;
+        flex-direction: row;
+        gap: 60px;
+    }
+
+    .header__main-botom-menu-botom-navigation-block-img {
+        display: block;
+    }
+}
+@media (min-width: 769px){
+    .header__main-botom {
+        justify-content: normal;
+        background-color: #E1EDE6;
+        padding: 38px 165px;
+    }
+}
